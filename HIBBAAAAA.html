@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Formulaire de demande de contact</title>
+<style>
+
+  body{
+    background: rgb(146, 200, 130);
+    margin: 24px;
+    --field-bg: white;
+    color:rgb(65, 136, 158);
+    border-radius:6px;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+  }
+  .card{
+    width: 1000px;
+    border: 3px solid white;
+    background: rgb(146, 200, 130);
+    padding: 22px;
+    box-sizing: border-box;
+    box-shadow: 0 6px 20px rgba(16,49,64,0.07);
+    color: black;
+  }
+  h1{
+    margin: 0 0 18px 0;
+    color: #1480b8;
+    text-align: center;
+    font-size: 22px;
+  }
+  .field {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 4px;
+    border: 1px solid #cfe6f2;
+    background: var(--field-bg);
+    box-sizing: border-box;
+    font-size: 14px;
+    color: #0f3b4b;
+    font-size: 13px;
+    
+  }
+  .need-section{
+    margin-top: 6px;
+  }
+  .need-label{
+    background: rgb(18, 131, 183);
+    color: white;
+    padding: 8px 12px;
+    width: 160px;
+    border-radius: 4px;
+    
+  }
+  .radios label{
+    font-size: 14px;
+    color: rgb(10, 59, 75);
+  }
+  textarea{
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid rgb(149, 147, 147);
+    font-size: 14px;
+    box-sizing: border-box;
+    background: rgb(186, 199, 206);
+    color: #083440;
+  }
+  .subscribe{
+    font-size: 13px;
+    color: #2b6b80;
+  }
+  legend{
+    background: rgb(25, 63, 129);
+    border-radius: 15px;
+    color: beige;
+  }
+  fieldset{
+    border:2px solid rgb(0, 0, 0) ;
+    width:500px ; 
+    margin:auto ;
+  }
+</style>
+</head>
+<body>
+  <div class="card" role="region" aria-label="Formulaire">
+    <h1>Randonnee de fin dannee</h1>
+    <div class="field">
+  <fieldset>
+    <legend>je midentifie</legend>
+  <label for="classe">classe <span class="req">*</span></label>
+   <select id="classe" name="classe" required>
+<option value=""> Sélectionner </option>
+ <option>mcm</option>
+    <option>dwfs</option>
+ <option>pme</option>
+      </select>
+       <label for="nom">Nom <span class="req">*</span></label>
+      <input id="nom" name="nom" type="text" required />
+
+      <label for="Email">Email<span class="req">*</span></label>
+      <input id="Email" name="Email" type="text" required />
+
+      <label for="mot de passe">mot de passe</label>
+      <input id="mot de passse" name="mot de passe" type="text" />
+    
+      </div>
+     </fieldset>
